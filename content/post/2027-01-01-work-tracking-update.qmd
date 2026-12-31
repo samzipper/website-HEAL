@@ -4,7 +4,7 @@ subtitle: "Tracking my work and non-work time."
 author: "Sam Zipper"
 date: 2026-12-31
 format:
-  html:
+  md:
     toc: true
 ---
 
