@@ -9,9 +9,7 @@ title: Lab Values, Code of Conduct, and Expectations
 
 # HEAL Code of Conduct
 
-HEAL is unequivocally committed to maintaining a respectful and welcoming work environment for our entire team and those we work with. We value the participation of every member of our community and want to ensure an that everyone has an enjoyable and fulfilling experience. Accordingly, everyone who participates in any HEAL project is expected to show respect and courtesy to other community members at all time.
-
-Sam Zipper, as head of HEAL, and all lab members, are dedicated to a ***harassment-free experience for everyone***, regardless of gender, gender identity and expression, sexual orientation, disability, physical appearance, body size, race, age, religion, political views, or any other factor. **We do not tolerate harassment by and/or of members of our community in any form**.
+HEAL is unequivocally committed to maintaining a respectful and welcoming work environment for our entire team and those we work with. We value the participation of every member of our community and want to ensure an that everyone has an enjoyable and fulfilling experience. Sam Zipper, as head of HEAL, and all lab members, are dedicated to a ***harassment-free experience for everyone***, regardless of gender, gender identity and expression, sexual orientation, disability, physical appearance, body size, race, age, religion, political views, or any other factor. **We do not tolerate harassment by and/or of members of our community in any form**.
 
 To make clear what is expected, we ask all members of HEAL and our collaborators to conform to the following Code of Conduct.
 
@@ -75,7 +73,7 @@ Our goal is to be be inclusive of all project participants, to offer junior memb
  - Responsibility for data collection, analysis, and presentation of results 
  - Substantial contribution in writing the manuscript (writing, figures, etc.) 
 
-In the words of Steve Carpenter, "author is a verb", so don't expect to be a co-author just because you thought of the idea and checked out afterwards. 
+In the words of Steve Carpenter, "author is a verb", so don't expect to be a co-author just because you thought of an idea or provided some data and didn't get involved afterwards.
 
 ## Data management
 An estimated [17% of scientific data 'disappears' per year](https://www.sciencedirect.com/science/article/pii/S0960982213014000) due to inadequate data archiving and documentation. We do not want any of our data to be included in that number. We use a broad definition of 'data management' to include raw data, processed data, code, model input/output files, written documents, and any other product that could conceivably be useful to someone else at any point in the future.
@@ -97,7 +95,7 @@ Graduate school/postdoctoral positions are like a full-time job, so working abou
 
 *If you struggle with working flexibly - working too much, working too little, feeling directionless - let Sam know and we can develop a work plan together.*
 
-To understand how much I (Sam) am working and whether I am using my time effectively, [I track all my work hours]({{< ref "/post/2025-01-01-work-tracking-update.html" >}}). I typically work 40-45 hours/week. There are things I am good at and things I still need to improve. I encourage everyone to track their own hours since it is very interesting and can help diagnose problems such as ineffective time management.
+To understand how much I (Sam) am working and whether I am using my time effectively, [I track all my work hours]({{< ref "/post/2027-01-01-work-tracking-update.html" >}}). I typically work 40-45 hours/week. There are things I am good at and things I still need to improve. I encourage everyone to track their own hours since it is very interesting and can help diagnose problems such as ineffective time management.
 
 # Credit and sources
 This document is a work-in-progress and will likely evolve through time - see the [website repository](https://github.com/samzipper/website-HEAL/blob/master/content/ValuesAndExpectations/_index.md) for version history. Material on this page is partially derived from and/or inspired by multiple sources:

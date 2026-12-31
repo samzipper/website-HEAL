@@ -8,6 +8,7 @@ abstract: "Nonperennial streams compose a large proportion of global stream leng
 featured: false
 publication: "*Freshwater Science*"
 tags: ["Ephemeral Hydrology"]
+url_pdf: "PDFs/NaveEtAl-2026-MicrobialAbundanceAIMS.pdf"
 doi: "10.1086/743800"
 ---
 
