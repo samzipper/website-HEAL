@@ -8,6 +8,7 @@ abstract: "Non-perennial streams, which dry at some point in time and space, com
 featured: false
 publication: "*Biogeochemistry*"
 tags: ["Ephemeral Hydrology"]
+url_pdf: "PDFs/NaveEtAl-2026-MicrobialAbundanceAIMS.pdf"
 doi: "10.1007/s10533-026-01354-8"
 ---
 
